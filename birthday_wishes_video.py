@@ -1,4 +1,3 @@
-
 from manim import *
 
 class Birthday(Scene):
