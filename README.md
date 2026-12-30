@@ -27,7 +27,7 @@ pip install manim
 Run the animation:
 
 ```bash
-manim -pql birthday_wishes_video.py Birthday
+manim -pqk birthday_wishes_video.py Birthday
 ```
 
 ## 👩‍💻 Developed By
