@@ -13,6 +13,9 @@ A **beginner-level Python project** created using the Manim animation library to
 - Python
 - Manim Community Edition
 
+## 🎬 Project Demo
+[▶ Watch Birthday Animation Video](https://drive.google.com/file/d/1Atdjnn6hVrfdnjfl95WBpp1AzD-YbYv4/view?usp=sharing)
+
 ## ▶️ Run Project
 
 Install Manim:
